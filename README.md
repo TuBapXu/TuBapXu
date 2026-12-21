@@ -1,5 +1,7 @@
 # Phạm Lê Thanh Tú · Data Engineer
 
+🎓 **Information Systems student** at VNUHCM – University of Science (HCMUS) · **2023 intake (K23)**
+
 I build batch and streaming pipelines for analytics. I focus on tracing records back to their source, keeping invalid data out of reports and making failed loads safe to retry.
 
 ![Python, SQL, Kafka, PySpark, HDFS](./tools-stream.svg) ![dbt, Mage, PostgreSQL, SQL Server, Docker](./tools-warehouse.svg)
