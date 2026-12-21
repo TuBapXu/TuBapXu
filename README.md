@@ -1,6 +1,6 @@
 # Phạm Lê Thanh Tú · Data Engineer
 
-🎓 **Information Systems student** at VNUHCM – University of Science (HCMUS) · **2023 intake (K23)**
+🎓 **Information Systems student** at VNUHCM – University of Science (HCMUS) · **2023 cohort**
 
 I build batch and streaming pipelines for analytics. I focus on tracing records back to their source, keeping invalid data out of reports and making failed loads safe to retry.
 
