@@ -2,19 +2,21 @@
 
 🎓 **Information Systems student** at VNUHCM – University of Science (HCMUS) · **2023 cohort**
 
-I build batch and streaming pipelines for analytics. I focus on tracing records back to their source, keeping invalid data out of reports and making failed loads safe to retry.
+I build batch and streaming pipelines and turn warehouse data into Power BI dashboards. I focus on tracing records back to their source, checking the numbers behind each report and making failed loads safe to retry.
 
 ![Python, SQL, Kafka, PySpark, HDFS](./tools-stream.svg) ![dbt, Mage, PostgreSQL, SQL Server, Docker](./tools-warehouse.svg)
 
-## [NYC Yellow Taxi](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project) · Trip data warehouse
+## [NYC Yellow Taxi](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project) · Data warehouse & Power BI dashboard
 
-I built the incremental `FactTaxiTrip` model in dbt and orchestrated the ETL pipeline in Mage. Each trip row in PostgreSQL stores the Parquet file’s checksum and the row number within that file.
+I built a [Power BI dashboard](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/tree/main/dashboard/dashboard.Report) to explore trip volume, revenue, routes and payment patterns. Users can compare monthly trends, drill through to a taxi zone and check ETL runs on a monitoring page.
+
+**Why did total charges rise as trips fell?** The [2023 source files](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/reports/b04/reconciliation_by_file.csv) contained **3.4% fewer trips** than in 2022, yet total charges rose **26.9%**. The average charge per trip climbed from **$21.67 to $28.46**.
 
 [![Monthly NYC Yellow Taxi trip records from 2021 through 2023. All 36 monthly row counts matched, totaling 108,870,632 records.](./nyc-taxi.svg)](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/reports/b04/reconciliation_by_file.csv)
 
-Our team reconciled **108,870,632 trip records** across 36 monthly files. For each file, we verified the row count and matched the totals for all nine monetary fields to the cent.
+I built the incremental `FactTaxiTrip` model in dbt and orchestrated the ETL pipeline in Mage. Each PostgreSQL row stores the source file’s checksum and row number. Our team reconciled **108,870,632 trips** across 36 files, matching row counts and all nine monetary totals to the cent for each file.
 
-[dbt fact model](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/dbt_project/models/marts/facts/FactTaxiTrip.sql) · [Mage pipeline](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/lab_project/pipelines/master_etl_pipeline/metadata.yaml) · [Reconciliation report](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/reports/b04/reconciliation_summary.md)
+[Power BI project](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/tree/main/dashboard) · [DAX measures](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/dashboard/dashboard.SemanticModel/definition/tables/_Measures.tmdl) · [dbt fact model](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/dbt_project/models/marts/facts/FactTaxiTrip.sql) · [Mage pipeline](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/lab_project/pipelines/master_etl_pipeline/metadata.yaml) · [Reconciliation report](https://github.com/TuBapXu/Yellow_Taxi_NYC_BI_Project/blob/main/reports/b04/reconciliation_summary.md)
 
 ## [Credit Card Transactions](./credit-card-streaming.md) · Real-time processing
 
