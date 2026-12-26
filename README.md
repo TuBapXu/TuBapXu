@@ -2,6 +2,8 @@
 
 🎓 **Information Systems student** at VNUHCM – University of Science (HCMUS) · **2023 cohort**
 
+[**Data Engineering Portfolio ↗**](https://tubapxu.github.io/)
+
 I build batch and streaming pipelines and turn warehouse data into Power BI dashboards. I focus on tracing records back to their source, checking the numbers behind each report and making failed loads safe to retry.
 
 ![Python, SQL, Kafka, PySpark, HDFS](./tools-stream.svg) ![dbt, Mage, PostgreSQL, SQL Server, Docker](./tools-warehouse.svg)
